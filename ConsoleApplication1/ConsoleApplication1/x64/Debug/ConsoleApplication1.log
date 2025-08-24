@@ -1,0 +1,5 @@
+﻿  Arr.cpp
+  ConsoleApplication1.cpp
+D:\Диструкторы\ConsoleApplication1\ConsoleApplication1\ConsoleApplication1.cpp(256,12): warning C4244: аргумент: преобразование "time_t" в "unsigned int", возможна потеря данных
+  Создание кода...
+  ConsoleApplication1.vcxproj -> D:\Диструкторы\ConsoleApplication1\x64\Debug\ConsoleApplication1.exe
